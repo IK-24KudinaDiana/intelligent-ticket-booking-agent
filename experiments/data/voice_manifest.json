@@ -1,0 +1,212 @@
+[
+  {
+    "voice_id": "V01",
+    "file": "voice/V01.ogg",
+    "utterance": "З Києва до Львова на 15.12.2026",
+    "corpus_id": "V001",
+    "difficulty": "easy"
+  },
+  {
+    "voice_id": "V02",
+    "file": "voice/V02.ogg",
+    "utterance": "З Одеси до Києва на 16.12.2026",
+    "corpus_id": "V002",
+    "difficulty": "easy"
+  },
+  {
+    "voice_id": "V03",
+    "file": "voice/V03.ogg",
+    "utterance": "З Харкова до Дніпра на 17.12.2026",
+    "corpus_id": "V003",
+    "difficulty": "easy"
+  },
+  {
+    "voice_id": "V04",
+    "file": "voice/V04.ogg",
+    "utterance": "З Полтави до Вінниці на 18.12.2026",
+    "corpus_id": "V004",
+    "difficulty": "easy"
+  },
+  {
+    "voice_id": "V05",
+    "file": "voice/V05.ogg",
+    "utterance": "Зі Львова до Ужгорода на 19.12.2026",
+    "corpus_id": "V005",
+    "difficulty": "easy"
+  },
+  {
+    "voice_id": "V06",
+    "file": "voice/V06.ogg",
+    "utterance": "З Дніпра до Запоріжжя на 20.12.2026",
+    "corpus_id": "V006",
+    "difficulty": "easy"
+  },
+  {
+    "voice_id": "V07",
+    "file": "voice/V07.ogg",
+    "utterance": "З Чернівців до Тернополя на 21.12.2026",
+    "corpus_id": "V007",
+    "difficulty": "easy"
+  },
+  {
+    "voice_id": "V08",
+    "file": "voice/V08.ogg",
+    "utterance": "З Житомира до Києва на 22.12.2026",
+    "corpus_id": "V008",
+    "difficulty": "easy"
+  },
+  {
+    "voice_id": "V09",
+    "file": "voice/V09.ogg",
+    "utterance": "З Сум до Харкова на 23.12.2026",
+    "corpus_id": "V009",
+    "difficulty": "easy"
+  },
+  {
+    "voice_id": "V10",
+    "file": "voice/V10.ogg",
+    "utterance": "З Миколаєва до Одеси на 24.12.2026",
+    "corpus_id": "V010",
+    "difficulty": "easy"
+  },
+  {
+    "voice_id": "V11",
+    "file": "voice/V11.ogg",
+    "utterance": "До Львова з Києва на 15.12.2026",
+    "corpus_id": "V011",
+    "difficulty": "medium"
+  },
+  {
+    "voice_id": "V12",
+    "file": "voice/V12.ogg",
+    "utterance": "До Києва з Одеси завтра ввечері",
+    "corpus_id": "V012",
+    "difficulty": "medium"
+  },
+  {
+    "voice_id": "V13",
+    "file": "voice/V13.ogg",
+    "utterance": "Їду в Харків з Києва на 16.12.2026",
+    "corpus_id": "V013",
+    "difficulty": "medium"
+  },
+  {
+    "voice_id": "V14",
+    "file": "voice/V14.ogg",
+    "utterance": "Київ-Львів на 17.12.2026",
+    "corpus_id": "V014",
+    "difficulty": "medium"
+  },
+  {
+    "voice_id": "V15",
+    "file": "voice/V15.ogg",
+    "utterance": "Одеса — Київ на 18.12.2026 на 2",
+    "corpus_id": "V015",
+    "difficulty": "medium"
+  },
+  {
+    "voice_id": "V16",
+    "file": "voice/V16.ogg",
+    "utterance": "Хочу квиток Київ Львів на 19.12.2026",
+    "corpus_id": "V016",
+    "difficulty": "medium"
+  },
+  {
+    "voice_id": "V17",
+    "file": "voice/V17.ogg",
+    "utterance": "Маршрут Дніпро Харків 20.12.2026 купе",
+    "corpus_id": "V017",
+    "difficulty": "medium"
+  },
+  {
+    "voice_id": "V18",
+    "file": "voice/V18.ogg",
+    "utterance": "Поїздка Вінниця Полтава 21.12.2026",
+    "corpus_id": "V018",
+    "difficulty": "medium"
+  },
+  {
+    "voice_id": "V19",
+    "file": "voice/V19.ogg",
+    "utterance": "Треба квитки Львів Ужгород 22.12.2026, нас 3",
+    "corpus_id": "V019",
+    "difficulty": "medium"
+  },
+  {
+    "voice_id": "V20",
+    "file": "voice/V20.ogg",
+    "utterance": "Житомир та Київ на 23.12.2026",
+    "corpus_id": "V020",
+    "difficulty": "medium"
+  },
+  {
+    "voice_id": "V21",
+    "file": "voice/V21.ogg",
+    "utterance": "А назад у неділю з Львова до Києва",
+    "corpus_id": "V021",
+    "difficulty": "hard"
+  },
+  {
+    "voice_id": "V22",
+    "file": "voice/V22.ogg",
+    "utterance": "Ні, не Львів, а Івано-Франківськ, їду з Києва на 15.12.2026",
+    "corpus_id": "V022",
+    "difficulty": "hard"
+  },
+  {
+    "voice_id": "V23",
+    "file": "voice/V23.ogg",
+    "utterance": "Не з Одеси, з Харкова до Києва на 16.12.2026",
+    "corpus_id": "V023",
+    "difficulty": "hard"
+  },
+  {
+    "voice_id": "V24",
+    "file": "voice/V24.ogg",
+    "utterance": "Давай краще на післязавтра, маршрут Київ Львів",
+    "corpus_id": "V024",
+    "difficulty": "hard"
+  },
+  {
+    "voice_id": "V25",
+    "file": "voice/V25.ogg",
+    "utterance": "Тоді двоє пасажирів, купе, з Дніпра до Києва 18.12.2026",
+    "corpus_id": "V025",
+    "difficulty": "hard"
+  },
+  {
+    "voice_id": "V26",
+    "file": "voice/V26.ogg",
+    "utterance": "Хочу поїхати Київською областю ні, з Києва до Житомира 19.12.2026",
+    "corpus_id": "V026",
+    "difficulty": "hard"
+  },
+  {
+    "voice_id": "V27",
+    "file": "voice/V27.ogg",
+    "utterance": "Квиточки на потягОдесаКиїв стоп: з Одеси до Києва 20.12.2026",
+    "corpus_id": "V027",
+    "difficulty": "hard"
+  },
+  {
+    "voice_id": "V28",
+    "file": "voice/V28.ogg",
+    "utterance": "Мені лише плацкарт і нижнє, Полтава Вінниця 21.12.2026",
+    "corpus_id": "V028",
+    "difficulty": "hard"
+  },
+  {
+    "voice_id": "V29",
+    "file": "voice/V29.ogg",
+    "utterance": "Бюджет максимум 450 гривень, Суми Харків завтра вранці",
+    "corpus_id": "V029",
+    "difficulty": "hard"
+  },
+  {
+    "voice_id": "V30",
+    "file": "voice/V30.ogg",
+    "utterance": "Нас буде троє дорослих, Чернігів Київ 22.12.2026",
+    "corpus_id": "V030",
+    "difficulty": "hard"
+  }
+]

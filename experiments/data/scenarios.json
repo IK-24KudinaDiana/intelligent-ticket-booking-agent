@@ -1,0 +1,123 @@
+[
+  {
+    "id": "S01",
+    "channel": "text",
+    "utterance": "Хочу квиток з Києва до Львова на 15.12.2026, нас 2",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Львів",
+      "departure_date": "2026-12-15",
+      "passengers": 2,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "recommendation_prefs": {
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "expected_top_train": "TEST-004"
+  },
+  {
+    "id": "S02",
+    "channel": "text",
+    "utterance": "З Одеси до Києва завтра ввечері, бюджет до 500 грн, купе, нижнє місце",
+    "expected": {
+      "departure": "Одеса",
+      "destination": "Київ",
+      "departure_date": "RELATIVE_TOMORROW",
+      "passengers": 1,
+      "preferred_time": "вечір",
+      "budget": 500,
+      "preferences": "нижнє місце, купе"
+    },
+    "recommendation_prefs": {
+      "preferred_time": "вечір",
+      "budget": 500,
+      "preferences": "купе"
+    },
+    "expected_top_train": "TEST-001"
+  },
+  {
+    "id": "S03",
+    "channel": "voice",
+    "utterance": "З Харкова до Дніпра на 20.12.2026 після 10:00, дешевше, нас 3",
+    "expected": {
+      "departure": "Харків",
+      "destination": "Дніпро",
+      "departure_date": "2026-12-20",
+      "passengers": 3,
+      "preferred_time": "після 10:00",
+      "budget": null,
+      "preferences": "дешевше"
+    },
+    "recommendation_prefs": {
+      "preferred_time": "після 10:00",
+      "budget": null,
+      "preferences": "дешевше"
+    },
+    "expected_top_train": "TEST-004"
+  },
+  {
+    "id": "S04",
+    "channel": "text",
+    "utterance": "З Києва до Львова на 18.12.2026 вранці, люкс, бюджет до 600 грн",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Львів",
+      "departure_date": "2026-12-18",
+      "passengers": 1,
+      "preferred_time": "ранок",
+      "budget": 600,
+      "preferences": "люкс"
+    },
+    "recommendation_prefs": {
+      "preferred_time": "ранок",
+      "budget": 600,
+      "preferences": "люкс"
+    },
+    "expected_top_train": "TEST-004"
+  },
+  {
+    "id": "S05",
+    "channel": "voice",
+    "utterance": "До Вінниці з Полтави на 22.12.2026, плацкарт, якомога швидше",
+    "expected": {
+      "departure": "Полтава",
+      "destination": "Вінниця",
+      "departure_date": "2026-12-22",
+      "passengers": 1,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "швидше, плацкарт"
+    },
+    "recommendation_prefs": {
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "швидше, плацкарт"
+    },
+    "expected_top_train": "TEST-004"
+  },
+  {
+    "id": "S06",
+    "channel": "text",
+    "utterance": "З Києва до Києва на 25.12.2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Київ",
+      "departure_date": "2026-12-25",
+      "passengers": 1,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "recommendation_prefs": {
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "expected_top_train": null,
+    "expect_contradiction": true
+  }
+]

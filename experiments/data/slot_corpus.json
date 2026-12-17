@@ -1,0 +1,3445 @@
+[
+  {
+    "id": "T001",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Києва до Львова на 15.12.2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Львів",
+      "departure_date": "2026-12-15",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T002",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Одеси до Києва на 16.12.2026",
+    "expected": {
+      "departure": "Одеса",
+      "destination": "Київ",
+      "departure_date": "2026-12-16",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T003",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Харкова до Дніпра на 17.12.2026",
+    "expected": {
+      "departure": "Харків",
+      "destination": "Дніпро",
+      "departure_date": "2026-12-17",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T004",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Полтави до Вінниці на 18.12.2026",
+    "expected": {
+      "departure": "Полтава",
+      "destination": "Вінниця",
+      "departure_date": "2026-12-18",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T005",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "Зі Львова до Ужгорода на 19.12.2026",
+    "expected": {
+      "departure": "Львів",
+      "destination": "Ужгород",
+      "departure_date": "2026-12-19",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T006",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Дніпра до Запоріжжя на 20.12.2026",
+    "expected": {
+      "departure": "Дніпро",
+      "destination": "Запоріжжя",
+      "departure_date": "2026-12-20",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T007",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Чернівців до Тернополя на 21.12.2026",
+    "expected": {
+      "departure": "Чернівці",
+      "destination": "Тернопіль",
+      "departure_date": "2026-12-21",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T008",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Житомира до Києва на 22.12.2026",
+    "expected": {
+      "departure": "Житомир",
+      "destination": "Київ",
+      "departure_date": "2026-12-22",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T009",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Сум до Харкова на 23.12.2026",
+    "expected": {
+      "departure": "Суми",
+      "destination": "Харків",
+      "departure_date": "2026-12-23",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T010",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Миколаєва до Одеси на 24.12.2026",
+    "expected": {
+      "departure": "Миколаїв",
+      "destination": "Одеса",
+      "departure_date": "2026-12-24",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T011",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Херсона до Миколаєва на 25.12.2026",
+    "expected": {
+      "departure": "Херсон",
+      "destination": "Миколаїв",
+      "departure_date": "2026-12-25",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T012",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Рівного до Луцька на 26.12.2026",
+    "expected": {
+      "departure": "Рівне",
+      "destination": "Луцьк",
+      "departure_date": "2026-12-26",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T013",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Черкас до Києва на 27.12.2026",
+    "expected": {
+      "departure": "Черкаси",
+      "destination": "Київ",
+      "departure_date": "2026-12-27",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T014",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Івано-Франківська до Львова на 28.12.2026",
+    "expected": {
+      "departure": "Івано-Франківськ",
+      "destination": "Львів",
+      "departure_date": "2026-12-28",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T015",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Кривого Рогу до Дніпра на 29.12.2026",
+    "expected": {
+      "departure": "Кривий Ріг",
+      "destination": "Дніпро",
+      "departure_date": "2026-12-29",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T016",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "Квиток з Києва до Одеси на 10.01.2027, нас 2",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Одеса",
+      "departure_date": "2027-01-10",
+      "passengers": 2,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T017",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Харкова до Києва на 11.01.2027 на 3 пасажири",
+    "expected": {
+      "departure": "Харків",
+      "destination": "Київ",
+      "departure_date": "2027-01-11",
+      "passengers": 3,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T018",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Львова до Києва завтра",
+    "expected": {
+      "departure": "Львів",
+      "destination": "Київ",
+      "departure_date": "RELATIVE_TOMORROW",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T019",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Одеси до Львова сьогодні",
+    "expected": {
+      "departure": "Одеса",
+      "destination": "Львів",
+      "departure_date": "RELATIVE_TODAY",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T020",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Дніпра до Києва післязавтра",
+    "expected": {
+      "departure": "Дніпро",
+      "destination": "Київ",
+      "departure_date": "RELATIVE_DAY_AFTER_TOMORROW",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T021",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Києва до Львова на 15.12.2026 ввечері",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Львів",
+      "departure_date": "2026-12-15",
+      "passengers": null,
+      "preferred_time": "вечір",
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T022",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Одеси до Києва на 16.12.2026 вранці, купе",
+    "expected": {
+      "departure": "Одеса",
+      "destination": "Київ",
+      "departure_date": "2026-12-16",
+      "passengers": null,
+      "preferred_time": "ранок",
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T023",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Харкова до Дніпра на 17.12.2026, бюджет до 500 грн",
+    "expected": {
+      "departure": "Харків",
+      "destination": "Дніпро",
+      "departure_date": "2026-12-17",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": 500,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T024",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Полтави до Вінниці на 18.12.2026, плацкарт, нижнє місце",
+    "expected": {
+      "departure": "Полтава",
+      "destination": "Вінниця",
+      "departure_date": "2026-12-18",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "плацкарт, нижнє місце"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T025",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "Зі Львова до Києва на 19.12.2026 після 10:00, дешевше",
+    "expected": {
+      "departure": "Львів",
+      "destination": "Київ",
+      "departure_date": "2026-12-19",
+      "passengers": null,
+      "preferred_time": "після 10:00",
+      "budget": null,
+      "preferences": "дешевше"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T026",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Дніпра до Одеси на 20.12.2026, люкс, бюджет до 900 грн",
+    "expected": {
+      "departure": "Дніпро",
+      "destination": "Одеса",
+      "departure_date": "2026-12-20",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": 900,
+      "preferences": "люкс"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T027",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Житомира до Києва на 21.12.2026 якомога швидше",
+    "expected": {
+      "departure": "Житомир",
+      "destination": "Київ",
+      "departure_date": "2026-12-21",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "швидше"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T028",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Сум до Києва на 22.12.2026 вдень на 2",
+    "expected": {
+      "departure": "Суми",
+      "destination": "Київ",
+      "departure_date": "2026-12-22",
+      "passengers": 2,
+      "preferred_time": "день",
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T029",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Миколаєва до Херсона на 23.12.2026, св",
+    "expected": {
+      "departure": "Миколаїв",
+      "destination": "Херсон",
+      "departure_date": "2026-12-23",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "св"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T030",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Черкас до Дніпра на 24.12.2026 до 18:00",
+    "expected": {
+      "departure": "Черкаси",
+      "destination": "Дніпро",
+      "departure_date": "2026-12-24",
+      "passengers": null,
+      "preferred_time": "до 18:00",
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T031",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Тернополя до Львова на 25.12.2026, верхнє місце, купе",
+    "expected": {
+      "departure": "Тернопіль",
+      "destination": "Львів",
+      "departure_date": "2026-12-25",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "верхнє місце, купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T032",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Луцька до Рівного на 26.12.2026, нас 4",
+    "expected": {
+      "departure": "Луцьк",
+      "destination": "Рівне",
+      "departure_date": "2026-12-26",
+      "passengers": 4,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T033",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Ужгорода до Львова на 27.12.2026 вночі",
+    "expected": {
+      "departure": "Ужгород",
+      "destination": "Львів",
+      "departure_date": "2026-12-27",
+      "passengers": null,
+      "preferred_time": "ніч",
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T034",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Хмельницького до Вінниці на 28.12.2026, бюджет до 400 грн, плацкарт",
+    "expected": {
+      "departure": "Хмельницький",
+      "destination": "Вінниця",
+      "departure_date": "2026-12-28",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": 400,
+      "preferences": "плацкарт"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T035",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Чернігова до Києва на 29.12.2026 зранку",
+    "expected": {
+      "departure": "Чернігів",
+      "destination": "Київ",
+      "departure_date": "2026-12-29",
+      "passengers": null,
+      "preferred_time": "ранок",
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T036",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Львова з Києва на 15.12.2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Львів",
+      "departure_date": "2026-12-15",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T037",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Києва з Одеси завтра ввечері",
+    "expected": {
+      "departure": "Одеса",
+      "destination": "Київ",
+      "departure_date": "RELATIVE_TOMORROW",
+      "passengers": null,
+      "preferred_time": "вечір",
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T038",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Їду в Харків з Києва на 16.12.2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Харків",
+      "departure_date": "2026-12-16",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T039",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Київ-Львів на 17.12.2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Львів",
+      "departure_date": "2026-12-17",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T040",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Одеса — Київ на 18.12.2026 на 2",
+    "expected": {
+      "departure": "Одеса",
+      "destination": "Київ",
+      "departure_date": "2026-12-18",
+      "passengers": 2,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T041",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Хочу квиток Київ Львів на 19.12.2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Львів",
+      "departure_date": "2026-12-19",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T042",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Маршрут Дніпро Харків 20.12.2026 купе",
+    "expected": {
+      "departure": "Дніпро",
+      "destination": "Харків",
+      "departure_date": "2026-12-20",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T043",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Поїздка Вінниця Полтава 21.12.2026",
+    "expected": {
+      "departure": "Вінниця",
+      "destination": "Полтава",
+      "departure_date": "2026-12-21",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T044",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Треба квитки Львів Ужгород 22.12.2026, нас 3",
+    "expected": {
+      "departure": "Львів",
+      "destination": "Ужгород",
+      "departure_date": "2026-12-22",
+      "passengers": 3,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T045",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Житомир та Київ на 23.12.2026",
+    "expected": {
+      "departure": "Житомир",
+      "destination": "Київ",
+      "departure_date": "2026-12-23",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T046",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Суми та Харків завтра",
+    "expected": {
+      "departure": "Суми",
+      "destination": "Харків",
+      "departure_date": "RELATIVE_TOMORROW",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T047",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "З Києва на Львів 24.12.2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Львів",
+      "departure_date": "2026-12-24",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T048",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Мені потрібен квиток до Одеси з Києва на 25.12.2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Одеса",
+      "departure_date": "2026-12-25",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T049",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Їду зі Львова в Ужгород 26.12.2026 вранці",
+    "expected": {
+      "departure": "Львів",
+      "destination": "Ужгород",
+      "departure_date": "2026-12-26",
+      "passengers": null,
+      "preferred_time": "ранок",
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T050",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Квиток Харків-Київ 27.12.2026 бюджет до 600 грн",
+    "expected": {
+      "departure": "Харків",
+      "destination": "Київ",
+      "departure_date": "2026-12-27",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": 600,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T051",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Дніпра з Запоріжжя 28.12.2026 плацкарт",
+    "expected": {
+      "departure": "Запоріжжя",
+      "destination": "Дніпро",
+      "departure_date": "2026-12-28",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "плацкарт"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T052",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Чернівці Тернопіль 29.12.2026 швидше",
+    "expected": {
+      "departure": "Чернівці",
+      "destination": "Тернопіль",
+      "departure_date": "2026-12-29",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "швидше"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T053",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Рівне Луцьк 30.12.2026 нижнє місце",
+    "expected": {
+      "departure": "Рівне",
+      "destination": "Луцьк",
+      "departure_date": "2026-12-30",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "нижнє місце"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T054",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Кривий Ріг Дніпро 31.12.2026 дешевше на 2",
+    "expected": {
+      "departure": "Кривий Ріг",
+      "destination": "Дніпро",
+      "departure_date": "2026-12-31",
+      "passengers": 2,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "дешевше"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T055",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Івано-Франківськ Львів 05.01.2027 люкс",
+    "expected": {
+      "departure": "Івано-Франківськ",
+      "destination": "Львів",
+      "departure_date": "2027-01-05",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "люкс"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T056",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Херсон Миколаїв 06.01.2027 після 12:00",
+    "expected": {
+      "departure": "Херсон",
+      "destination": "Миколаїв",
+      "departure_date": "2027-01-06",
+      "passengers": null,
+      "preferred_time": "після 12:00",
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T057",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Черкаси Київ 07.01.2027 ввечері купе",
+    "expected": {
+      "departure": "Черкаси",
+      "destination": "Київ",
+      "departure_date": "2027-01-07",
+      "passengers": null,
+      "preferred_time": "вечір",
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T058",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Тернопіль Львів 08.01.2027 бюджет до 350 грн",
+    "expected": {
+      "departure": "Тернопіль",
+      "destination": "Львів",
+      "departure_date": "2027-01-08",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": 350,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T059",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Луцьк Рівне 09.01.2027 нас двоє",
+    "expected": {
+      "departure": "Луцьк",
+      "destination": "Рівне",
+      "departure_date": "2027-01-09",
+      "passengers": 2,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T060",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Ужгород Львів 10.01.2027 якомога швидше",
+    "expected": {
+      "departure": "Ужгород",
+      "destination": "Львів",
+      "departure_date": "2027-01-10",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "швидше"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T061",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "А назад у неділю з Львова до Києва",
+    "expected": {
+      "departure": "Львів",
+      "destination": "Київ",
+      "departure_date": "RELATIVE_NEXT_SUNDAY",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "еліпсис «назад» + день тижня"
+  },
+  {
+    "id": "T062",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Ні, не Львів, а Івано-Франківськ, їду з Києва на 15.12.2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Івано-Франківськ",
+      "departure_date": "2026-12-15",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "виправлення міста призначення"
+  },
+  {
+    "id": "T063",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Не з Одеси, з Харкова до Києва на 16.12.2026",
+    "expected": {
+      "departure": "Харків",
+      "destination": "Київ",
+      "departure_date": "2026-12-16",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "виправлення міста відправлення"
+  },
+  {
+    "id": "T064",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Давай краще на післязавтра, маршрут Київ Львів",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Львів",
+      "departure_date": "RELATIVE_DAY_AFTER_TOMORROW",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "уточнення дати + міста без з/до"
+  },
+  {
+    "id": "T065",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Тоді двоє пасажирів, купе, з Дніпра до Києва 18.12.2026",
+    "expected": {
+      "departure": "Дніпро",
+      "destination": "Київ",
+      "departure_date": "2026-12-18",
+      "passengers": 2,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": "уточнення пасажирів і вагона"
+  },
+  {
+    "id": "T066",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Хочу поїхати Київською областю ні, з Києва до Житомира 19.12.2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Житомир",
+      "departure_date": "2026-12-19",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "шум у формулюванні"
+  },
+  {
+    "id": "T067",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Квиточки на потягОдесаКиїв стоп: з Одеси до Києва 20.12.2026",
+    "expected": {
+      "departure": "Одеса",
+      "destination": "Київ",
+      "departure_date": "2026-12-20",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "шум + нормальний маршрут"
+  },
+  {
+    "id": "T068",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Мені лише плацкарт і нижнє, Полтава Вінниця 21.12.2026",
+    "expected": {
+      "departure": "Полтава",
+      "destination": "Вінниця",
+      "departure_date": "2026-12-21",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "плацкарт, нижнє місце"
+    },
+    "notes": "побажання перед містами"
+  },
+  {
+    "id": "T069",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Бюджет максимум 450 гривень, Суми Харків завтра вранці",
+    "expected": {
+      "departure": "Суми",
+      "destination": "Харків",
+      "departure_date": "RELATIVE_TOMORROW",
+      "passengers": null,
+      "preferred_time": "ранок",
+      "budget": 450,
+      "preferences": null
+    },
+    "notes": "бюджет розмовно"
+  },
+  {
+    "id": "T070",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Нас буде троє дорослих, Чернігів Київ 22.12.2026",
+    "expected": {
+      "departure": "Чернігів",
+      "destination": "Київ",
+      "departure_date": "2026-12-22",
+      "passengers": 3,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "пасажири розмовно"
+  },
+  {
+    "id": "T071",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Можна найдешевший варіант Миколаїв Одеса 23.12.2026",
+    "expected": {
+      "departure": "Миколаїв",
+      "destination": "Одеса",
+      "departure_date": "2026-12-23",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "дешевше"
+    },
+    "notes": "дешевше синонім"
+  },
+  {
+    "id": "T072",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Потрібен найшвидший рейс Херсон Миколаїв 24.12.2026",
+    "expected": {
+      "departure": "Херсон",
+      "destination": "Миколаїв",
+      "departure_date": "2026-12-24",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "швидше"
+    },
+    "notes": "швидше синонім"
+  },
+  {
+    "id": "T073",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Їду не в купе, а в плацкарт, Львів Ужгород 25.12.2026",
+    "expected": {
+      "departure": "Львів",
+      "destination": "Ужгород",
+      "departure_date": "2026-12-25",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "плацкарт"
+    },
+    "notes": "заперечення типу вагона"
+  },
+  {
+    "id": "T074",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Скасуй Харків, конечна Дніпро, старт Київ 26.12.2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Дніпро",
+      "departure_date": "2026-12-26",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "вільні ролі міст"
+  },
+  {
+    "id": "T075",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Початкова точка Житомир, кінцева Київ, дата 27.12.2026",
+    "expected": {
+      "departure": "Житомир",
+      "destination": "Київ",
+      "departure_date": "2026-12-27",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "ролі словами"
+  },
+  {
+    "id": "T076",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Звідки Черкаси, куди Дніпро, коли 28.12.2026",
+    "expected": {
+      "departure": "Черкаси",
+      "destination": "Дніпро",
+      "departure_date": "2026-12-28",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "питальні маркери маршруту"
+  },
+  {
+    "id": "T077",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Відправлення Тернопіль прибуття Львів 29.12.2026 вечір купе",
+    "expected": {
+      "departure": "Тернопіль",
+      "destination": "Львів",
+      "departure_date": "2026-12-29",
+      "passengers": null,
+      "preferred_time": "вечір",
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": "відправлення/прибуття"
+  },
+  {
+    "id": "T078",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Не сьогодні, а завтра: Рівне Луцьк",
+    "expected": {
+      "departure": "Рівне",
+      "destination": "Луцьк",
+      "departure_date": "RELATIVE_TOMORROW",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "виправлення дати"
+  },
+  {
+    "id": "T079",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Київ до Львова але стоп призначення Ужгород 30.12.2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Ужгород",
+      "departure_date": "2026-12-30",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "виправлення destination mid-sentence"
+  },
+  {
+    "id": "T080",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Двоє нижніх у купе, Харків Київ 31.12.2026 бюджет 700",
+    "expected": {
+      "departure": "Харків",
+      "destination": "Київ",
+      "departure_date": "2026-12-31",
+      "passengers": 2,
+      "preferred_time": null,
+      "budget": 700,
+      "preferences": "нижнє місце, купе"
+    },
+    "notes": "щільний пакет умов"
+  },
+  {
+    "id": "T081",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Хочу тільки місце біля вікна, Одеса Київ 02.01.2027",
+    "expected": {
+      "departure": "Одеса",
+      "destination": "Київ",
+      "departure_date": "2027-01-02",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "біля вікна"
+    },
+    "notes": "біля вікна"
+  },
+  {
+    "id": "T082",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Біля проходу будь ласка, Дніпро Запоріжжя 03.01.2027",
+    "expected": {
+      "departure": "Дніпро",
+      "destination": "Запоріжжя",
+      "departure_date": "2027-01-03",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "біля проходу"
+    },
+    "notes": "біля проходу"
+  },
+  {
+    "id": "T083",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Нас 1 людина св з Києва до Одеси 04.01.2027",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Одеса",
+      "departure_date": "2027-01-04",
+      "passengers": 1,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "св"
+    },
+    "notes": "явний один пасажир + св"
+  },
+  {
+    "id": "T084",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Після дев'ятої ранку з Полтави до Вінниці 05.01.2027",
+    "expected": {
+      "departure": "Полтава",
+      "destination": "Вінниця",
+      "departure_date": "2027-01-05",
+      "passengers": null,
+      "preferred_time": "після 09:00",
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "час словами"
+  },
+  {
+    "id": "T085",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "До восьмої вечора з Сум до Харкова 06.01.2027",
+    "expected": {
+      "departure": "Суми",
+      "destination": "Харків",
+      "departure_date": "2027-01-06",
+      "passengers": null,
+      "preferred_time": "до 20:00",
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "час до HH"
+  },
+  {
+    "id": "T086",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Кривий Ріг у Дніпро на 07.01.2027 дешевше",
+    "expected": {
+      "departure": "Кривий Ріг",
+      "destination": "Дніпро",
+      "departure_date": "2027-01-07",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "дешевше"
+    },
+    "notes": "у замість до"
+  },
+  {
+    "id": "T087",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Іванофранківськ Львів 08.01.2027",
+    "expected": {
+      "departure": "Івано-Франківськ",
+      "destination": "Львів",
+      "departure_date": "2027-01-08",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "місто без дефіса"
+  },
+  {
+    "id": "T088",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "З міста Київ у місто Львів п'ятнадцятого грудня 2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Львів",
+      "departure_date": "2026-12-15",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "дата словами — може впасти на rules"
+  },
+  {
+    "id": "T089",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Треба квиток туди: старт Одеса фініш Львів дата 09.01.2027",
+    "expected": {
+      "departure": "Одеса",
+      "destination": "Львів",
+      "departure_date": "2027-01-09",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "старт/фініш"
+  },
+  {
+    "id": "T090",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Змінюю напрямок: тепер з Львова до Києва 10.01.2027",
+    "expected": {
+      "departure": "Львів",
+      "destination": "Київ",
+      "departure_date": "2027-01-10",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "явна зміна слотів"
+  },
+  {
+    "id": "T091",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Замість купе хочу плацкарт і не з Києва, а з Житомира до Вінниці 12.01.2027",
+    "expected": {
+      "departure": "Житомир",
+      "destination": "Вінниця",
+      "departure_date": "2027-01-12",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "плацкарт"
+    },
+    "notes": "подвійне виправлення: вагон і місто"
+  },
+  {
+    "id": "T092",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Коротко: Одеса→Київ, післязавтра, троє, бюджет 550",
+    "expected": {
+      "departure": "Одеса",
+      "destination": "Київ",
+      "departure_date": "RELATIVE_DAY_AFTER_TOMORROW",
+      "passengers": 3,
+      "preferred_time": null,
+      "budget": 550,
+      "preferences": null
+    },
+    "notes": "стрілка і щільний запис"
+  },
+  {
+    "id": "T093",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Бабуся їде з Чернігова, онук з Києва — ні, обидва з Чернігова до Києва 13.01.2027 на 2",
+    "expected": {
+      "departure": "Чернігів",
+      "destination": "Київ",
+      "departure_date": "2027-01-13",
+      "passengers": 2,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "суперечливі ролі в одній репліці"
+  },
+  {
+    "id": "T094",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Чи можна квиток Харків/Київ на 14.01.2027 дешевше будь-який час",
+    "expected": {
+      "departure": "Харків",
+      "destination": "Київ",
+      "departure_date": "2027-01-14",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "дешевше"
+    },
+    "notes": "слеш між містами"
+  },
+  {
+    "id": "T095",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Поїздка туди-назад ні лише туди: Львів до Ужгорода 15.01.2027",
+    "expected": {
+      "departure": "Львів",
+      "destination": "Ужгород",
+      "departure_date": "2027-01-15",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "відмова від туди-назад"
+  },
+  {
+    "id": "T096",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Час не важливий, важливий люкс, Суми→Київ 16.01.2027",
+    "expected": {
+      "departure": "Суми",
+      "destination": "Київ",
+      "departure_date": "2027-01-16",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "люкс"
+    },
+    "notes": "заперечення часу + стрілка"
+  },
+  {
+    "id": "T097",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Не 2, а 4 пасажири; маршрут Дніпро Одеса 17.01.2027",
+    "expected": {
+      "departure": "Дніпро",
+      "destination": "Одеса",
+      "departure_date": "2027-01-17",
+      "passengers": 4,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "виправлення кількості пасажирів"
+  },
+  {
+    "id": "T098",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Бюджет не до 800, а до 500 грн, Київ Львів 18.01.2027 купе",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Львів",
+      "departure_date": "2027-01-18",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": 500,
+      "preferences": "купе"
+    },
+    "notes": "виправлення бюджету"
+  },
+  {
+    "id": "T099",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Місце верхнє біля вікна, плацкарт, Полтава Харків 19.01.2027",
+    "expected": {
+      "departure": "Полтава",
+      "destination": "Харків",
+      "departure_date": "2027-01-19",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "верхнє місце, біля вікна, плацкарт"
+    },
+    "notes": "кілька побажань місця"
+  },
+  {
+    "id": "T100",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Виїзд близько опівночі з Миколаєва до Херсона 20.01.2027",
+    "expected": {
+      "departure": "Миколаїв",
+      "destination": "Херсон",
+      "departure_date": "2027-01-20",
+      "passengers": null,
+      "preferred_time": "ніч",
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "опівночі як ніч"
+  },
+  {
+    "id": "T101",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Скасовую все попереднє. Новий запит: Тернопіль Чернівці 21.01.2027",
+    "expected": {
+      "departure": "Тернопіль",
+      "destination": "Чернівці",
+      "departure_date": "2027-01-21",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "скидання контексту в одній репліці"
+  },
+  {
+    "id": "T102",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Квиток на потяг, міста: відправний пункт Рівне, пункт призначення Луцьк, 22.01.2027",
+    "expected": {
+      "departure": "Рівне",
+      "destination": "Луцьк",
+      "departure_date": "2027-01-22",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "канцелярит"
+  },
+  {
+    "id": "T103",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Львів чи Франківськ? Франківськ. З Києва 23.01.2027",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Івано-Франківськ",
+      "departure_date": "2027-01-23",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "вибір між містами скороченням"
+  },
+  {
+    "id": "T104",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "На післязавтра ранок-день, без нічного, Київ Одеса, нас двоє, дешевше",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Одеса",
+      "departure_date": "RELATIVE_DAY_AFTER_TOMORROW",
+      "passengers": 2,
+      "preferred_time": "ранок",
+      "budget": null,
+      "preferences": "дешевше"
+    },
+    "notes": "складний час + кілька умов"
+  },
+  {
+    "id": "T105",
+    "channel": "text",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Грн ліміт 620, тип св, Хмельницький Вінниця 24.01.2027",
+    "expected": {
+      "departure": "Хмельницький",
+      "destination": "Вінниця",
+      "departure_date": "2027-01-24",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": 620,
+      "preferences": "св"
+    },
+    "notes": "бюджет без слова бюджет"
+  },
+  {
+    "id": "T106",
+    "channel": "text",
+    "difficulty": "edge",
+    "intent": "search",
+    "utterance": "З Києва до Києва на 25.12.2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Київ",
+      "departure_date": "2026-12-25",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "однакове місто"
+  },
+  {
+    "id": "T107",
+    "channel": "text",
+    "difficulty": "edge",
+    "intent": "search",
+    "utterance": "Хочу купити квиток",
+    "expected": {
+      "departure": null,
+      "destination": null,
+      "departure_date": null,
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "немає маршруту"
+  },
+  {
+    "id": "T108",
+    "channel": "text",
+    "difficulty": "edge",
+    "intent": "search",
+    "utterance": "На завтра на 2 пасажири купе",
+    "expected": {
+      "departure": null,
+      "destination": null,
+      "departure_date": "RELATIVE_TOMORROW",
+      "passengers": 2,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": "без міст"
+  },
+  {
+    "id": "T109",
+    "channel": "text",
+    "difficulty": "edge",
+    "intent": "search",
+    "utterance": "Бюджет до 300 грн і нижнє місце",
+    "expected": {
+      "departure": null,
+      "destination": null,
+      "departure_date": null,
+      "passengers": null,
+      "preferred_time": null,
+      "budget": 300,
+      "preferences": "нижнє місце"
+    },
+    "notes": "лише бюджет і місце"
+  },
+  {
+    "id": "T110",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Києва до Харкова на 10.01.2027",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Харків",
+      "departure_date": "2027-01-10",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T111",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Харкова з Києва на 10.01.2027, купе",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Харків",
+      "departure_date": "2027-01-10",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T112",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Київ Харків 10.01.2027 на 1, плацкарт",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Харків",
+      "departure_date": "2027-01-10",
+      "passengers": 1,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "плацкарт"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T113",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Львова до Одеси на 11.01.2027",
+    "expected": {
+      "departure": "Львів",
+      "destination": "Одеса",
+      "departure_date": "2027-01-11",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T114",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Одеси з Львова на 11.01.2027, купе",
+    "expected": {
+      "departure": "Львів",
+      "destination": "Одеса",
+      "departure_date": "2027-01-11",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T115",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Львів Одеса 11.01.2027 на 2, дешевше",
+    "expected": {
+      "departure": "Львів",
+      "destination": "Одеса",
+      "departure_date": "2027-01-11",
+      "passengers": 2,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "дешевше"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T116",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Одеси до Дніпра на 12.01.2027",
+    "expected": {
+      "departure": "Одеса",
+      "destination": "Дніпро",
+      "departure_date": "2027-01-12",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T117",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Дніпра з Одеси на 12.01.2027, купе",
+    "expected": {
+      "departure": "Одеса",
+      "destination": "Дніпро",
+      "departure_date": "2027-01-12",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T118",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Одеса Дніпро 12.01.2027 на 3, швидше",
+    "expected": {
+      "departure": "Одеса",
+      "destination": "Дніпро",
+      "departure_date": "2027-01-12",
+      "passengers": 3,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "швидше"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T119",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Дніпра до Києва на 13.01.2027",
+    "expected": {
+      "departure": "Дніпро",
+      "destination": "Київ",
+      "departure_date": "2027-01-13",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T120",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Києва з Дніпра на 13.01.2027, купе",
+    "expected": {
+      "departure": "Дніпро",
+      "destination": "Київ",
+      "departure_date": "2027-01-13",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T121",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Дніпро Київ 13.01.2027 на 1, люкс",
+    "expected": {
+      "departure": "Дніпро",
+      "destination": "Київ",
+      "departure_date": "2027-01-13",
+      "passengers": 1,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "люкс"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T122",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Харкова до Львова на 14.01.2027",
+    "expected": {
+      "departure": "Харків",
+      "destination": "Львів",
+      "departure_date": "2027-01-14",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T123",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Львова з Харкова на 14.01.2027, купе",
+    "expected": {
+      "departure": "Харків",
+      "destination": "Львів",
+      "departure_date": "2027-01-14",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T124",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Харків Львів 14.01.2027 на 2, плацкарт",
+    "expected": {
+      "departure": "Харків",
+      "destination": "Львів",
+      "departure_date": "2027-01-14",
+      "passengers": 2,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "плацкарт"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T125",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Вінниці до Києва на 15.01.2027",
+    "expected": {
+      "departure": "Вінниця",
+      "destination": "Київ",
+      "departure_date": "2027-01-15",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T126",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Києва з Вінниці на 15.01.2027, купе",
+    "expected": {
+      "departure": "Вінниця",
+      "destination": "Київ",
+      "departure_date": "2027-01-15",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T127",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Вінниця Київ 15.01.2027 на 3, дешевше",
+    "expected": {
+      "departure": "Вінниця",
+      "destination": "Київ",
+      "departure_date": "2027-01-15",
+      "passengers": 3,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "дешевше"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T128",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Києва до Чернівців на 16.01.2027",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Чернівці",
+      "departure_date": "2027-01-16",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T129",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Чернівців з Києва на 16.01.2027, купе",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Чернівці",
+      "departure_date": "2027-01-16",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T130",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Київ Чернівці 16.01.2027 на 1, швидше",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Чернівці",
+      "departure_date": "2027-01-16",
+      "passengers": 1,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "швидше"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T131",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Луцька до Києва на 17.01.2027",
+    "expected": {
+      "departure": "Луцьк",
+      "destination": "Київ",
+      "departure_date": "2027-01-17",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T132",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Києва з Луцька на 17.01.2027, купе",
+    "expected": {
+      "departure": "Луцьк",
+      "destination": "Київ",
+      "departure_date": "2027-01-17",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T133",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Луцьк Київ 17.01.2027 на 2, люкс",
+    "expected": {
+      "departure": "Луцьк",
+      "destination": "Київ",
+      "departure_date": "2027-01-17",
+      "passengers": 2,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "люкс"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T134",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Рівного до Києва на 18.01.2027",
+    "expected": {
+      "departure": "Рівне",
+      "destination": "Київ",
+      "departure_date": "2027-01-18",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T135",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Києва з Рівного на 18.01.2027, купе",
+    "expected": {
+      "departure": "Рівне",
+      "destination": "Київ",
+      "departure_date": "2027-01-18",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T136",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Рівне Київ 18.01.2027 на 3, плацкарт",
+    "expected": {
+      "departure": "Рівне",
+      "destination": "Київ",
+      "departure_date": "2027-01-18",
+      "passengers": 3,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "плацкарт"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T137",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Запоріжжя до Києва на 19.01.2027",
+    "expected": {
+      "departure": "Запоріжжя",
+      "destination": "Київ",
+      "departure_date": "2027-01-19",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T138",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Києва з Запоріжжя на 19.01.2027, купе",
+    "expected": {
+      "departure": "Запоріжжя",
+      "destination": "Київ",
+      "departure_date": "2027-01-19",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T139",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Запоріжжя Київ 19.01.2027 на 1, дешевше",
+    "expected": {
+      "departure": "Запоріжжя",
+      "destination": "Київ",
+      "departure_date": "2027-01-19",
+      "passengers": 1,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "дешевше"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T140",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Києва до Херсона на 20.01.2027",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Херсон",
+      "departure_date": "2027-01-20",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T141",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Херсона з Києва на 20.01.2027, купе",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Херсон",
+      "departure_date": "2027-01-20",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T142",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Київ Херсон 20.01.2027 на 2, швидше",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Херсон",
+      "departure_date": "2027-01-20",
+      "passengers": 2,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "швидше"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T143",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Одеси до Херсона на 21.01.2027",
+    "expected": {
+      "departure": "Одеса",
+      "destination": "Херсон",
+      "departure_date": "2027-01-21",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T144",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Херсона з Одеси на 21.01.2027, купе",
+    "expected": {
+      "departure": "Одеса",
+      "destination": "Херсон",
+      "departure_date": "2027-01-21",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T145",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Одеса Херсон 21.01.2027 на 3, люкс",
+    "expected": {
+      "departure": "Одеса",
+      "destination": "Херсон",
+      "departure_date": "2027-01-21",
+      "passengers": 3,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "люкс"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T146",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Полтави до Харкова на 22.01.2027",
+    "expected": {
+      "departure": "Полтава",
+      "destination": "Харків",
+      "departure_date": "2027-01-22",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T147",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Харкова з Полтави на 22.01.2027, купе",
+    "expected": {
+      "departure": "Полтава",
+      "destination": "Харків",
+      "departure_date": "2027-01-22",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T148",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Полтава Харків 22.01.2027 на 1, плацкарт",
+    "expected": {
+      "departure": "Полтава",
+      "destination": "Харків",
+      "departure_date": "2027-01-22",
+      "passengers": 1,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "плацкарт"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T149",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Сум до Києва на 23.01.2027",
+    "expected": {
+      "departure": "Суми",
+      "destination": "Київ",
+      "departure_date": "2027-01-23",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T150",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Києва з Сум на 23.01.2027, купе",
+    "expected": {
+      "departure": "Суми",
+      "destination": "Київ",
+      "departure_date": "2027-01-23",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T151",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Суми Київ 23.01.2027 на 2, дешевше",
+    "expected": {
+      "departure": "Суми",
+      "destination": "Київ",
+      "departure_date": "2027-01-23",
+      "passengers": 2,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "дешевше"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T152",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Чернігова до Черкас на 24.01.2027",
+    "expected": {
+      "departure": "Чернігів",
+      "destination": "Черкаси",
+      "departure_date": "2027-01-24",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T153",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Черкас з Чернігова на 24.01.2027, купе",
+    "expected": {
+      "departure": "Чернігів",
+      "destination": "Черкаси",
+      "departure_date": "2027-01-24",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T154",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Чернігів Черкаси 24.01.2027 на 3, швидше",
+    "expected": {
+      "departure": "Чернігів",
+      "destination": "Черкаси",
+      "departure_date": "2027-01-24",
+      "passengers": 3,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "швидше"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T155",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Тернополя до Києва на 25.01.2027",
+    "expected": {
+      "departure": "Тернопіль",
+      "destination": "Київ",
+      "departure_date": "2027-01-25",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T156",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Києва з Тернополя на 25.01.2027, купе",
+    "expected": {
+      "departure": "Тернопіль",
+      "destination": "Київ",
+      "departure_date": "2027-01-25",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T157",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Тернопіль Київ 25.01.2027 на 1, люкс",
+    "expected": {
+      "departure": "Тернопіль",
+      "destination": "Київ",
+      "departure_date": "2027-01-25",
+      "passengers": 1,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "люкс"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T158",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Ужгорода до Києва на 26.01.2027",
+    "expected": {
+      "departure": "Ужгород",
+      "destination": "Київ",
+      "departure_date": "2027-01-26",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T159",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Києва з Ужгорода на 26.01.2027, купе",
+    "expected": {
+      "departure": "Ужгород",
+      "destination": "Київ",
+      "departure_date": "2027-01-26",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T160",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Ужгород Київ 26.01.2027 на 2, плацкарт",
+    "expected": {
+      "departure": "Ужгород",
+      "destination": "Київ",
+      "departure_date": "2027-01-26",
+      "passengers": 2,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "плацкарт"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T161",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Хмельницького до Києва на 27.01.2027",
+    "expected": {
+      "departure": "Хмельницький",
+      "destination": "Київ",
+      "departure_date": "2027-01-27",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T162",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Києва з Хмельницького на 27.01.2027, купе",
+    "expected": {
+      "departure": "Хмельницький",
+      "destination": "Київ",
+      "departure_date": "2027-01-27",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T163",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Хмельницький Київ 27.01.2027 на 3, дешевше",
+    "expected": {
+      "departure": "Хмельницький",
+      "destination": "Київ",
+      "departure_date": "2027-01-27",
+      "passengers": 3,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "дешевше"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T164",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Миколаєва до Києва на 28.01.2027",
+    "expected": {
+      "departure": "Миколаїв",
+      "destination": "Київ",
+      "departure_date": "2027-01-28",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T165",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Києва з Миколаєва на 28.01.2027, купе",
+    "expected": {
+      "departure": "Миколаїв",
+      "destination": "Київ",
+      "departure_date": "2027-01-28",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T166",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Миколаїв Київ 28.01.2027 на 1, швидше",
+    "expected": {
+      "departure": "Миколаїв",
+      "destination": "Київ",
+      "departure_date": "2027-01-28",
+      "passengers": 1,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "швидше"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T167",
+    "channel": "text",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Кривого Рогу до Києва на 29.01.2027",
+    "expected": {
+      "departure": "Кривий Ріг",
+      "destination": "Київ",
+      "departure_date": "2027-01-29",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": ""
+  },
+  {
+    "id": "T168",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Києва з Кривого Рогу на 29.01.2027, купе",
+    "expected": {
+      "departure": "Кривий Ріг",
+      "destination": "Київ",
+      "departure_date": "2027-01-29",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": ""
+  },
+  {
+    "id": "T169",
+    "channel": "text",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Кривий Ріг Київ 29.01.2027 на 2, люкс",
+    "expected": {
+      "departure": "Кривий Ріг",
+      "destination": "Київ",
+      "departure_date": "2027-01-29",
+      "passengers": 2,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "люкс"
+    },
+    "notes": ""
+  },
+  {
+    "id": "V001",
+    "channel": "voice",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Києва до Львова на 15.12.2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Львів",
+      "departure_date": "2026-12-15",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V01",
+    "audio_file": "voice/V01.ogg"
+  },
+  {
+    "id": "V002",
+    "channel": "voice",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Одеси до Києва на 16.12.2026",
+    "expected": {
+      "departure": "Одеса",
+      "destination": "Київ",
+      "departure_date": "2026-12-16",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V02",
+    "audio_file": "voice/V02.ogg"
+  },
+  {
+    "id": "V003",
+    "channel": "voice",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Харкова до Дніпра на 17.12.2026",
+    "expected": {
+      "departure": "Харків",
+      "destination": "Дніпро",
+      "departure_date": "2026-12-17",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V03",
+    "audio_file": "voice/V03.ogg"
+  },
+  {
+    "id": "V004",
+    "channel": "voice",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Полтави до Вінниці на 18.12.2026",
+    "expected": {
+      "departure": "Полтава",
+      "destination": "Вінниця",
+      "departure_date": "2026-12-18",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V04",
+    "audio_file": "voice/V04.ogg"
+  },
+  {
+    "id": "V005",
+    "channel": "voice",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "Зі Львова до Ужгорода на 19.12.2026",
+    "expected": {
+      "departure": "Львів",
+      "destination": "Ужгород",
+      "departure_date": "2026-12-19",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V05",
+    "audio_file": "voice/V05.ogg"
+  },
+  {
+    "id": "V006",
+    "channel": "voice",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Дніпра до Запоріжжя на 20.12.2026",
+    "expected": {
+      "departure": "Дніпро",
+      "destination": "Запоріжжя",
+      "departure_date": "2026-12-20",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V06",
+    "audio_file": "voice/V06.ogg"
+  },
+  {
+    "id": "V007",
+    "channel": "voice",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Чернівців до Тернополя на 21.12.2026",
+    "expected": {
+      "departure": "Чернівці",
+      "destination": "Тернопіль",
+      "departure_date": "2026-12-21",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V07",
+    "audio_file": "voice/V07.ogg"
+  },
+  {
+    "id": "V008",
+    "channel": "voice",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Житомира до Києва на 22.12.2026",
+    "expected": {
+      "departure": "Житомир",
+      "destination": "Київ",
+      "departure_date": "2026-12-22",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V08",
+    "audio_file": "voice/V08.ogg"
+  },
+  {
+    "id": "V009",
+    "channel": "voice",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Сум до Харкова на 23.12.2026",
+    "expected": {
+      "departure": "Суми",
+      "destination": "Харків",
+      "departure_date": "2026-12-23",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V09",
+    "audio_file": "voice/V09.ogg"
+  },
+  {
+    "id": "V010",
+    "channel": "voice",
+    "difficulty": "easy",
+    "intent": "search",
+    "utterance": "З Миколаєва до Одеси на 24.12.2026",
+    "expected": {
+      "departure": "Миколаїв",
+      "destination": "Одеса",
+      "departure_date": "2026-12-24",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V10",
+    "audio_file": "voice/V10.ogg"
+  },
+  {
+    "id": "V011",
+    "channel": "voice",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Львова з Києва на 15.12.2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Львів",
+      "departure_date": "2026-12-15",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V11",
+    "audio_file": "voice/V11.ogg"
+  },
+  {
+    "id": "V012",
+    "channel": "voice",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "До Києва з Одеси завтра ввечері",
+    "expected": {
+      "departure": "Одеса",
+      "destination": "Київ",
+      "departure_date": "RELATIVE_TOMORROW",
+      "passengers": null,
+      "preferred_time": "вечір",
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V12",
+    "audio_file": "voice/V12.ogg"
+  },
+  {
+    "id": "V013",
+    "channel": "voice",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Їду в Харків з Києва на 16.12.2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Харків",
+      "departure_date": "2026-12-16",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V13",
+    "audio_file": "voice/V13.ogg"
+  },
+  {
+    "id": "V014",
+    "channel": "voice",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Київ-Львів на 17.12.2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Львів",
+      "departure_date": "2026-12-17",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V14",
+    "audio_file": "voice/V14.ogg"
+  },
+  {
+    "id": "V015",
+    "channel": "voice",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Одеса — Київ на 18.12.2026 на 2",
+    "expected": {
+      "departure": "Одеса",
+      "destination": "Київ",
+      "departure_date": "2026-12-18",
+      "passengers": 2,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V15",
+    "audio_file": "voice/V15.ogg"
+  },
+  {
+    "id": "V016",
+    "channel": "voice",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Хочу квиток Київ Львів на 19.12.2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Львів",
+      "departure_date": "2026-12-19",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V16",
+    "audio_file": "voice/V16.ogg"
+  },
+  {
+    "id": "V017",
+    "channel": "voice",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Маршрут Дніпро Харків 20.12.2026 купе",
+    "expected": {
+      "departure": "Дніпро",
+      "destination": "Харків",
+      "departure_date": "2026-12-20",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V17",
+    "audio_file": "voice/V17.ogg"
+  },
+  {
+    "id": "V018",
+    "channel": "voice",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Поїздка Вінниця Полтава 21.12.2026",
+    "expected": {
+      "departure": "Вінниця",
+      "destination": "Полтава",
+      "departure_date": "2026-12-21",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V18",
+    "audio_file": "voice/V18.ogg"
+  },
+  {
+    "id": "V019",
+    "channel": "voice",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Треба квитки Львів Ужгород 22.12.2026, нас 3",
+    "expected": {
+      "departure": "Львів",
+      "destination": "Ужгород",
+      "departure_date": "2026-12-22",
+      "passengers": 3,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V19",
+    "audio_file": "voice/V19.ogg"
+  },
+  {
+    "id": "V020",
+    "channel": "voice",
+    "difficulty": "medium",
+    "intent": "search",
+    "utterance": "Житомир та Київ на 23.12.2026",
+    "expected": {
+      "departure": "Житомир",
+      "destination": "Київ",
+      "departure_date": "2026-12-23",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V20",
+    "audio_file": "voice/V20.ogg"
+  },
+  {
+    "id": "V021",
+    "channel": "voice",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "А назад у неділю з Львова до Києва",
+    "expected": {
+      "departure": "Львів",
+      "destination": "Київ",
+      "departure_date": "RELATIVE_NEXT_SUNDAY",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V21",
+    "audio_file": "voice/V21.ogg"
+  },
+  {
+    "id": "V022",
+    "channel": "voice",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Ні, не Львів, а Івано-Франківськ, їду з Києва на 15.12.2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Івано-Франківськ",
+      "departure_date": "2026-12-15",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V22",
+    "audio_file": "voice/V22.ogg"
+  },
+  {
+    "id": "V023",
+    "channel": "voice",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Не з Одеси, з Харкова до Києва на 16.12.2026",
+    "expected": {
+      "departure": "Харків",
+      "destination": "Київ",
+      "departure_date": "2026-12-16",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V23",
+    "audio_file": "voice/V23.ogg"
+  },
+  {
+    "id": "V024",
+    "channel": "voice",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Давай краще на післязавтра, маршрут Київ Львів",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Львів",
+      "departure_date": "RELATIVE_DAY_AFTER_TOMORROW",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V24",
+    "audio_file": "voice/V24.ogg"
+  },
+  {
+    "id": "V025",
+    "channel": "voice",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Тоді двоє пасажирів, купе, з Дніпра до Києва 18.12.2026",
+    "expected": {
+      "departure": "Дніпро",
+      "destination": "Київ",
+      "departure_date": "2026-12-18",
+      "passengers": 2,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "купе"
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V25",
+    "audio_file": "voice/V25.ogg"
+  },
+  {
+    "id": "V026",
+    "channel": "voice",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Хочу поїхати Київською областю ні, з Києва до Житомира 19.12.2026",
+    "expected": {
+      "departure": "Київ",
+      "destination": "Житомир",
+      "departure_date": "2026-12-19",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V26",
+    "audio_file": "voice/V26.ogg"
+  },
+  {
+    "id": "V027",
+    "channel": "voice",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Квиточки на потягОдесаКиїв стоп: з Одеси до Києва 20.12.2026",
+    "expected": {
+      "departure": "Одеса",
+      "destination": "Київ",
+      "departure_date": "2026-12-20",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V27",
+    "audio_file": "voice/V27.ogg"
+  },
+  {
+    "id": "V028",
+    "channel": "voice",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Мені лише плацкарт і нижнє, Полтава Вінниця 21.12.2026",
+    "expected": {
+      "departure": "Полтава",
+      "destination": "Вінниця",
+      "departure_date": "2026-12-21",
+      "passengers": null,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": "плацкарт, нижнє місце"
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V28",
+    "audio_file": "voice/V28.ogg"
+  },
+  {
+    "id": "V029",
+    "channel": "voice",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Бюджет максимум 450 гривень, Суми Харків завтра вранці",
+    "expected": {
+      "departure": "Суми",
+      "destination": "Харків",
+      "departure_date": "RELATIVE_TOMORROW",
+      "passengers": null,
+      "preferred_time": "ранок",
+      "budget": 450,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V29",
+    "audio_file": "voice/V29.ogg"
+  },
+  {
+    "id": "V030",
+    "channel": "voice",
+    "difficulty": "hard",
+    "intent": "search",
+    "utterance": "Нас буде троє дорослих, Чернігів Київ 22.12.2026",
+    "expected": {
+      "departure": "Чернігів",
+      "destination": "Київ",
+      "departure_date": "2026-12-22",
+      "passengers": 3,
+      "preferred_time": null,
+      "budget": null,
+      "preferences": null
+    },
+    "notes": "озвучити для Whisper WER",
+    "voice_id": "V30",
+    "audio_file": "voice/V30.ogg"
+  }
+]
